@@ -21,7 +21,7 @@ El demo se puntuó con el mismo criterio para todos:
 Casos especiales:
 
 - **No presentó:** se descuentan 10 puntos del total, con mínimo 0. El demo se estimó con lo que hay en el repo: hasta 6 si la URL pública funciona y el código implementa el flujo, y hasta 4 si solo corre en local. En estos casos, y cuando no hay nota del docente, la nota final es la de la revisión.
-- **Falta justificada y avisada:** el demo se puntuó con su video y no hay descuento.
+- **Falta justificada:** el demo se puntuó con su video y no hay descuento.
 - **Sin entrega:** 0.
 
 ## Notas
@@ -66,7 +66,7 @@ Casos especiales:
 | 36 | Jimmy Noblejas | 6.5 | 1 | 1.5 | 1.5 | 1.5 | 2 | 1 | 15 | 0 | 15 | 18 | **17** | Presentó |
 | 37 | Jonatan Amaya | 4 | 0 | 1 | 1 | 2 | 1.5 | 1 | 10.5 | -10 | 1 | — | **1** | No presentó: −10 |
 | 38 | Fiorella Becerril | 5 | 0.5 | 2 | 1.5 | 1 | 2 | 1 | 13 | 0 | 13 | 18 | **16** | Presentó |
-| 39 | Mirian De la Cruz | 5 | 0 | 1.5 | 2 | 2 | 2 | 1 | 13.5 | -10 | 4 | 0 | **4** | No presentó: −10 |
+| 39 | Mirian De la Cruz | 5 | 0.5 | 1.5 | 2 | 2 | 2 | 1 | 14 | 0 | 14 | — | **14** | Falta justificada; envió su video |
 | 40 | Alvaro Carhuamaca | 8 | 1 | 2.5 | 2 | 2 | 2 | 1 | 18.5 | 0 | 19 | 15 | **17** | Presentó |
 | 41 | Victor Roman | 5 | 0.5 | 1 | 1 | 1 | 0.5 | 1 | 10 | 0 | 10 | 18 | **14** | Presentó |
 | 42 | Nicolas Silva | 8 | 1 | 3 | 2 | 2 | 2 | 2 | 20 | 0 | 20 | 20 | **20** | Presentó |
