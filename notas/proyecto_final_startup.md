@@ -21,7 +21,7 @@ El demo se puntuó con el mismo criterio para todos:
 Casos especiales:
 
 - **No presentó:** se descuentan 10 puntos del total, con mínimo 0. El demo se estimó con lo que hay en el repo: hasta 6 si la URL pública funciona y el código implementa el flujo, y hasta 4 si solo corre en local. En estos casos, y cuando no hay nota del docente, la nota final es la de la revisión.
-- **Falta justificada:** si el video de respaldo se pasó en clase, no hay descuento.
+- **Falta justificada y avisada:** el demo se puntuó con su video y no hay descuento.
 - **Sin entrega:** 0.
 
 ## Notas
@@ -45,7 +45,7 @@ Casos especiales:
 | 15 | Pierre Calderon | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | No entregó |
 | 16 | Josue Soria | 6 | 0 | 1.5 | 2 | 2 | 2 | 1 | 14.5 | -10 | 5 | 0 | **5** | No presentó: −10 |
 | 17 | Cristian Wong | 6 | 0 | 3 | 1.5 | 2 | 2 | 1 | 15.5 | -10 | 6 | 0 | **6** | No presentó: −10 |
-| 18 | Valeria Vicente | 6 | 0 | 1.5 | 2 | 2 | 2 | 1 | 14.5 | -10 | 5 | 0 | **5** | No presentó: −10 |
+| 18 | Valeria Vicente | 7 | 1 | 1.5 | 2 | 2 | 2 | 1 | 16.5 | 0 | 17 | — | **17** | Falta justificada; envió su video |
 | 19 | Victor Guardia | 5.5 | 0.5 | 2 | 2 | 2 | 2 | 1 | 15 | 0 | 15 | 19 | **17** | Presentó |
 | 20 | Isabella Albarran | 3 | 0.5 | 2.5 | 2 | 2 | 2 | 1 | 13 | 0 | 13 | 16 | **15** | Presentó |
 | 21 | Ricardo Macedo | 8 | 1 | 2.5 | 2 | 2 | 2 | 2 | 19.5 | 0 | 20 | 15 | **18** | Presentó |
